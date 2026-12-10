@@ -1,0 +1,17 @@
+﻿EVAL_REPORT.md
+
+.venv/
+.git/
+.cursor/
+.pytest_cache/
+__pycache__/
+*.pyc
+data/
+.env
+tests/
+eval/
+docs/
+*.md
+!sample_docs/*.md
+not_upload/
+q.json

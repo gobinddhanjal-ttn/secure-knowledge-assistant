@@ -1,0 +1,14 @@
+mcp==1.30.0
+chromadb==1.5.9
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.27.0
+PyYAML==6.0.4
+python-dotenv==1.2.4
+uvicorn==0.56.0
+starlette==1.10.0
+pytest==9.2.0
+httpx==0.29.0
+fastapi==0.165.2
+langgraph==1.2.25
+openai==3.66.0

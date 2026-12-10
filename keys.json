@@ -1,0 +1,9 @@
+{
+  "_comment": "DEMO-ONLY keys. Only SHA-256 hashes are stored. Replace with your own keys for any real deployment.",
+  "keys": [
+    {"name": "demo-hr", "team": "hr", "sha256": "b930d78af48a353fe47b0c317dbed573b9faf59f68a6dd0dba1a1887d2c862ad", "revoked": false},
+    {"name": "demo-finance", "team": "finance", "sha256": "5e39933f312b26136514c725e0cedd7323ad3508c0edf7055852c708df3d3c70", "revoked": false},
+    {"name": "demo-general", "team": "general", "sha256": "124e4ae4ad5a6cd69804b276aebbc499385da9699b1e532edae8dbe96df8b32e", "revoked": false},
+    {"name": "demo-revoked", "team": "hr", "sha256": "9931c7e6c2d3c2bc3777433234cf089204dcb4f85e954a9b7cbcd6a2d8ed5dfc", "revoked": true}
+  ]
+}
